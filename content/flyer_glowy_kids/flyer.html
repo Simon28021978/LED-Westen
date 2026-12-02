@@ -45,7 +45,7 @@
   .top2 { background: var(--navy); color:#fff; padding: 9mm 14mm 7mm; }
   .top2 h2 { margin:2mm 0 0; font-size: 20pt; font-weight:800; }
   .top2 h2 span { color: var(--yellow); }
-  .why { display:grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; padding: 7mm 14mm 0; }
+  .why { display:grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; padding: 6mm 14mm 0; }
   .why div { background:#fff; border:1px solid var(--line); border-radius:3mm; padding:4mm; }
   .why b { display:block; color: var(--navy); font-size: 10pt; margin-bottom:1.5mm; }
   .why p { margin:0; font-size: 8.6pt; line-height:1.45; }
@@ -68,9 +68,16 @@
   .contact .box b { color: var(--yellow); }
   .contact p { margin: 0 0 1.5mm; font-size: 9pt; line-height:1.45; }
   .small { font-size: 7pt; color: var(--muted); line-height:1.45; }
-  .photos { display:grid; grid-template-columns: 1.6fr 1fr; gap:4mm; padding: 6mm 14mm 0; }
-  .photos img { width:100%; height:62mm; object-fit:cover; border-radius:3mm; display:block; }
+  .photos { display:grid; grid-template-columns: 1.6fr 1fr; gap:4mm; padding: 7mm 14mm 0; }
+  .photos img { width:100%; height:58mm; object-fit:cover; border-radius:3mm; display:block; }
   .photos p { grid-column: 1 / span 2; margin: 1mm 0 0; font-size: 8pt; color: var(--muted); }
+  .contactbar { position:absolute; left:14mm; right:14mm; bottom:10mm; background: var(--navy); color:#fff; border-radius:3mm; padding:6mm 7mm; display:grid; grid-template-columns: 1.1fr 1.1fr 1fr; gap:5mm; align-items:center; }
+  .contactbar p { margin:0; }
+  .cb-label { font-size:7.5pt; letter-spacing:.14em; text-transform:uppercase; color: var(--yellow); font-weight:700; margin-bottom:1.5mm !important; }
+  .cb-name { font-size: 12pt; font-weight:800; }
+  .cb-line { font-size: 9.5pt; line-height:1.5; color:#dfe3ec; }
+  .cb-line b { color:#fff; }
+  .cb-cta { background: var(--yellow); color: var(--navy); font-weight:800; font-size: 10.5pt; border-radius:2.5mm; padding: 4mm; text-align:center; line-height:1.3; }
 </style>
 </head>
 <body>
@@ -164,9 +171,15 @@
     <h2>Warum Glowy Kids <span>in Ihr Sortiment</span> passt</h2>
   </div>
 
+  <div class="photos">
+    <img src="img/kinder_ranzen_1.png" alt="Zwei Schulkinder mit LED-Warncape über dem Schulranzen">
+    <img src="img/kinder_ranzen_2.png" alt="Mädchen mit LED-Warncape über dem Schulranzen">
+    <p>Glowy Kids im Einsatz: Das Cape passt über den Schulranzen – mit Motiv-Patch zum Selbstgestalten.</p>
+  </div>
+
   <div class="why">
     <div><span class="num">1</span><b>Zusatzverkauf mit Anlass</b><p>Ranzenkauf, Kinderschuh, Winterjacke: Eltern denken in diesem Moment an den Schulweg. Das Cape liegt griffbereit daneben.</p></div>
-    <div><span class="num">2</span><b>Leuchtet selbst</b><p>Reflektoren wirken erst im Scheinwerferlicht. Unsere LEDs leuchten aktiv – das ist der Unterschied zur klassischen Warnweste.</p></div>
+    <div><span class="num">2</span><b>Leuchtet selbst</b><p>Reflektoren wirken erst im Scheinwerferlicht. Unsere LEDs leuchten aktiv – der Unterschied zur klassischen Warnweste.</p></div>
     <div><span class="num">3</span><b>Kinder wollen es tragen</b><p>Drei Farben und Motiv-Patches zum Selbstgestalten. Die Patches bringen Wiederholungskäufe an die Kasse.</p></div>
   </div>
 
@@ -181,28 +194,21 @@
         <tr><td>Klett-Patch, alle Motive</td><td>onesize</td><td class="n">1,83 €</td><td class="n">3,90 €</td><td class="n">44 %</td></tr>
       </tbody>
     </table>
-    <p class="small">* Marge bezogen auf UVP ohne 19 % MwSt.</p>
+    <p class="small" style="margin-top:1.5mm">* Marge bezogen auf UVP ohne 19 % MwSt. · EKP netto zzgl. MwSt. · Preise gültig Herbst/Winter 2026/27</p>
   </div>
 
-  <div class="sec contact">
-    <div class="box">
-      <p><b>Bestellung &amp; Kontakt</b></p>
-      <p>Kostenlose Muster? Gern – kurze Mail genügt.</p>
-      <p>Simon Schirrmacher, Vertriebsleitung<br>simon@heyreflect.com<br>heyreflect.com</p>
+  <div class="contactbar">
+    <div>
+      <p class="cb-label">Bestellung &amp; Kontakt</p>
+      <p class="cb-name">Simon Schirrmacher</p>
+      <p class="cb-line">Vertriebsleitung</p>
     </div>
     <div>
-      <p class="small"><b>heyReflect UG (haftungsbeschränkt)</b><br>Babenkoppel 22 · 22927 Großhansdorf</p>
-      <p class="small">Familienunternehmen aus dem Hamburger Umland, gegründet 2017. U. a. bei Globetrotter gelistet.<br>Es gelten die AGB von heyReflect.</p>
+      <p class="cb-line"><b>simon@heyreflect.com</b></p>
+      <p class="cb-line">heyreflect.com</p>
     </div>
+    <div class="cb-cta">Kostenlose Muster?<br>Kurze Mail genügt.</div>
   </div>
-
-  <div class="photos">
-    <img src="img/kinder_ranzen_1.png" alt="Zwei Schulkinder mit LED-Warncape über dem Schulranzen">
-    <img src="img/kinder_ranzen_2.png" alt="Mädchen mit LED-Warncape über dem Schulranzen">
-    <p>Glowy Kids im Einsatz: Das Cape passt über den Schulranzen – mit Motiv-Patch zum Selbstgestalten.</p>
-  </div>
-
-  <div class="foot"><span>Preise gültig Herbst/Winter 2026/27, EKP netto zzgl. MwSt.</span><span>heyreflect.com</span></div>
 </section>
 
 </body>
