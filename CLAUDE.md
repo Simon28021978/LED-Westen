@@ -58,9 +58,14 @@ Händlermarge auf UVP netto (19 % MwSt.): ca. 35–44 %, Sport-/Freizeitweste ca
 8. Fehlt: Mindestbestellmenge, Staffelpreise, Versandkosten, Lieferzeit, Zahlungsziel, AGB-Link
 9. Gibt es weitere Editionen (z. B. Rad)?
 
-## ICP Händlerakquise (verbindlich)
-- **Volumen vor Einzelladen**: Filialisten (ab ca. 3 Häusern mit nennenswerter Fläche), Ketten, Verbundgruppen (INTERSPORT, SPORT 2000, ZEG), große Onlinehändler
-- **Kein ICP**: Einzelläden und Kleinstfilialisten, die nur eine Handvoll Westen abnehmen → aussortieren bzw. Klasse C, nicht anschreiben
+## ICP Händlerakquise (verbindlich, Stand 04.12.2026)
+- **Volumen bleibt Priorität**: Filialisten (ab ca. 3 Häusern mit nennenswerter Fläche), Ketten, große Onlinehändler – Einstieg mit M- oder L-Paket
+- **Ausnahme Einzelläden (seit 04.12.2026)**: Kleine Läden (1–3 Häuser) sind ICP, wenn das Sortiment genau passt – Einstieg mit S-Paket (Probierpaket):
+  - ICP 1: Kinderläden / Kinder-Concept-Stores (Kindermode, Kinder-Accessoires)
+  - ICP 2: Fahrradläden mit Zubehör und Kinder-/Familiensortiment (Kinderräder, Kindersitze, Anhänger, Helme, Licht)
+  - ICP 3: Schulranzen-Fachgeschäfte (Ranzenberatung, gern mit Kategorie Sicherheit)
+  - Begründung: Erste Bestellung kam von Gans Glückselig (Bremen, ein Kinder-Concept-Store) über das S-Paket, mit kinderlastiger Zusammenstellung
+- **Kein ICP**: Läden ohne Zubehör-/Textilsortiment (reine E-Bike-Stores, Refurbished-Fahrradhändler), Schuh-Discounter, Laufläden (LED-Westen meist vorhanden, Kinderprodukte passen nicht), Verbundzentralen (INTERSPORT eG, SPORT 2000) und Verbände → aussortieren bzw. Klasse C
 - Jeden neuen Lead und jeden Mail-Entwurf vor Versand gegen diese Regel prüfen
 
 ## Arbeitslisten (Google Drive, geteilte Ablage „Vertrieb“)
