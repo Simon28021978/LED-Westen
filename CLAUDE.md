@@ -12,7 +12,7 @@ Quelle für alle Produkt- und Preisdaten: `vertrieb/broschueren/heyReflect_Brosc
 - Es gelten die AGB von heyReflect
 - Claim: „Wir kleiden euch in Sicherheit“ · Leitsatz: „Aktiv leuchten statt nur reflektieren“
 
-Stand: 10.12.2026 (zusammengeführt aus `main` vom 20./25.11. und dem Arbeitsstand vom 03./04.12.). Diese Datei liest jede neue Session zuerst. Bei neuen Entscheidungen hier nachtragen.
+Stand: 10.12.2026 (zusammengeführt aus `main` vom 20./25.11., dem Arbeitsstand vom 03./04.12. und der Weihnachtsaktion bis 10.12.). Diese Datei liest jede neue Session zuerst. Bei neuen Entscheidungen hier nachtragen.
 
 ## Hintergrund
 - Gegründet 2017 von Lisa (Simons Frau), Vision: Kinder im Straßenverkehr sicherer machen. Lisa: lisa@heyreflect.com.
@@ -129,10 +129,19 @@ Händlermarge auf UVP netto (19 % MwSt.): ca. 35–44 %, Sport-/Freizeitweste ca
 - Mittelgroß angeschrieben (19./20.11.): Rachow, Stadler, Hahne, MEGA Bike, Wollesen (info@), Das RADhaus, my Boo/Küstenrad (jonas@my-boo.de).
 - Mailaktion inhabergeführte Läden: 14 Mails am 20.11. versendet, Unterwegs-Zentrale am 19.11. – Details `vertrieb/mailaktion_inhaber_uebergabe.md`.
 - Später geplant: große Outdoor-Händler (Unterwegs, Bergfreunde, Zippel's) über Einkauf und Pilot; Sport 2000 / Intersport erst Saison 27/28; Reitsport, Hundebedarf, Kitas/Schulen/Verkehrswacht.
-- Aktueller Pipeline-Stand: Google Sheet (führend) und `daten/pipeline_check_2026-12-04.csv`.
+- Aktueller Pipeline-Stand: Google Sheet (führend) und `daten/pipeline_stand_2026-12-10.csv` (Änderungen seit 04.12.).
+
+## Weihnachtsaktion 2026 (Stand 10.12.2026)
+- 09.12.: 55 Händlermails als Antwort im bestehenden Verlauf versendet (21 mit zwei Vor-Mails, 34 mit einer). Bestellschluss **16.12.2026**.
+- Vorlage und Gruppensätze: `vertrieb/weihnachtsaktion_2026/vorlage_weihnachtsmail.md` · Empfänger mit Anrede, Gruppe, Antwortstand: `daten/weihnachtsaktion_haendler_2026-12-10.csv`.
+- 34 ältere Nachfass-Entwürfe wurden vorher in Gmail gelöscht (laut Simon; in Gmail nicht mehr nachprüfbar). Stand 10.12.: keine offenen Entwürfe.
+- Antworten bis 10.12. 09:15 UTC: Widerspruch Kunst und Spiel; Absagen Stadler, MEGA BIKE (vorerst); bluesky erst 2027; Sport Conrad und Bikesnboards nur Eingangsbestätigung. Keine Bestellung.
+- **Widerspruchsliste (nie wieder anschreiben)**: Kunst und Spiel (info@kunstundspiel.de, 09.12.2026).
+- Regel Mails: nur als Gmail-Entwurf, Antwort im Verlauf, Anrede wie bisher (Du/Ihr bei Thies, Jonas, Wollesen, Hammer; sonst Sie), ein Satz je Händlergruppe.
+- Offen: UVP-Angabe in der Weihnachtsmail widerspricht der Paketregel „kein UVP in der Kommunikation“ – klären.
 
 ## Ordner
-- `recherche/` Rohrecherchen (Rico) · `daten/` bewertete Listen, Pipeline-Checks (Daniel) · `strategie/` ICP, Scoring, Akquiseplan · `vertrieb/` Anschreiben, Briefe, Flyer, Broschüre, Mailaktionen · `content/` Händlerpakete, Glowy-Kids-Flyer · `briefings/` Notizen · `.claude/agents/` Tim, Rico, Daniel, Gabi · `mods/` Claude-Code-Mods
+- `recherche/` Rohrecherchen (Rico) · `daten/` bewertete Listen, Pipeline-Checks (Daniel) · `strategie/` ICP, Scoring, Akquiseplan · `vertrieb/` Anschreiben, Briefe, Flyer, Broschüre, Mailaktionen · `content/` Händlerpakete, Glowy-Kids-Flyer · `vertrieb/weihnachtsaktion_2026/` Weihnachtsmail · `briefings/` Notizen · `.claude/agents/` Tim, Rico, Daniel, Gabi · `mods/` Claude-Code-Mods
 
 ## Stil
 Deutsch, kurz, Stichpunkte, norddeutsch-nüchtern, keine Floskeln, ehrlich bei Lücken und Risiken. Maximal 2–3 Rückfragen.
