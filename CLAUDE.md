@@ -82,6 +82,13 @@ Händlermarge auf UVP netto (19 % MwSt.): ca. 35–44 %, Sport-/Freizeitweste ca
 - Fördervereine HH: „Leads – Fördervereine Grundschulen Hamburg“ (Blatt „Pipeline“ führend)
 - Werbeaussagen wie „über 20.000 Familien“ oder „von unabhängigen Instituten geprüft“ nur mit Beleg verwenden
 
+## Team (Agenten unter `.claude/agents/`)
+- **Tim** (`tim-teamleiter`): plant, delegiert in fester Reihenfolge Rico → Daniel → Gabi, prüft Ergebnisse, berichtet knapp
+- **Rico** (`rico-recherche`): Web-Recherche von Händlern und Großabnehmern, nur mit Quelle → `recherche/`
+- **Daniel** (`daniel-daten`): bereinigt, dedupliziert, bewertet Leads (Fit-Score, A/B/C), Pipeline-Checks → `daten/`
+- **Gabi** (`gabi-grafik`): Produkttexte, Landingpages, Social-Posts, Flyer und Grafiken → `content/`
+- **Skill `led-prospect-research`** (`.claude/skills/`): ICP anwenden, Recherche, Pipeline-Auswertung; Arbeitsgrundlage für Tim, Rico, Daniel. Seine `references/icp.md` (24.11.) ist in Teilen überholt – es gilt die ICP-Regel oben (04.12.).
+
 ## Regeln für alle Agenten
 - Technische Daten, Normen und Preise nur aus dieser Datei bzw. der Broschüre; Unklares als `[TODO: Angabe fehlt]` markieren
 - Normkonformität nur produkt- und farbgenau angeben (siehe Tabelle)
@@ -141,7 +148,7 @@ Händlermarge auf UVP netto (19 % MwSt.): ca. 35–44 %, Sport-/Freizeitweste ca
 - Offen: UVP-Angabe in der Weihnachtsmail widerspricht der Paketregel „kein UVP in der Kommunikation“ – klären.
 
 ## Ordner
-- `recherche/` Rohrecherchen (Rico) · `daten/` bewertete Listen, Pipeline-Checks (Daniel) · `strategie/` ICP, Scoring, Akquiseplan · `vertrieb/` Anschreiben, Briefe, Flyer, Broschüre, Mailaktionen · `content/` Händlerpakete, Glowy-Kids-Flyer · `vertrieb/weihnachtsaktion_2026/` Weihnachtsmail · `briefings/` Notizen · `.claude/agents/` Tim, Rico, Daniel, Gabi · `mods/` Claude-Code-Mods
+- `recherche/` Rohrecherchen (Rico) · `daten/` bewertete Listen, Pipeline-Checks (Daniel) · `strategie/` ICP, Scoring, Akquiseplan · `vertrieb/` Anschreiben, Briefe, Flyer, Broschüren (Fördervereine unter `vertrieb/broschueren/foerdervereine/`), Mailaktionen · `content/` Händlerpakete, Glowy-Kids-Flyer · `vertrieb/weihnachtsaktion_2026/` Weihnachtsmail · `briefings/` Notizen · `.claude/agents/` Tim, Rico, Daniel, Gabi · `.claude/skills/` Recherche-Skill · `mods/` Claude-Code-Mods
 
 ## Stil
 Deutsch, kurz, Stichpunkte, norddeutsch-nüchtern, keine Floskeln, ehrlich bei Lücken und Risiken. Maximal 2–3 Rückfragen.
