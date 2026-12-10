@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>heyReflect Glowy Kids – Händlerinfo</title>
+<style>
+  @page { size: A4; margin: 0; }
+  :root { --navy:#1e2a47; --yellow:#f6d23c; --neon:#d9f23a; --ink:#1b1b1b; --muted:#5b6170; --line:#e3e5ea; --bg:#f7f7f5; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; font-family: Inter, "DejaVu Sans", sans-serif; color: var(--ink); background:#fff; }
+  .page { width:210mm; height:297mm; position:relative; overflow:hidden; page-break-after:always; background: var(--bg); }
+  .page:last-child { page-break-after:auto; }
+
+  /* Seite 1 */
+  .hero { background: var(--navy); color:#fff; padding: 12mm 14mm 0 14mm; height: 104mm; position:relative; }
+  .logo { height: 9mm; position:relative; }
+  .eyebrow { position:relative; margin: 5mm 0 2mm; font-size: 8.5pt; letter-spacing: .18em; text-transform: uppercase; color: var(--yellow); font-weight:600; }
+  h1 { position:relative; font-size: 27pt; line-height:1.05; margin:0; font-weight:800; letter-spacing:-.01em; }
+  h1 span { color: var(--yellow); }
+  .sub { position:relative; font-size: 11pt; margin: 3mm 0 0; color:#dfe3ec; max-width: 92mm; line-height:1.4; }
+  .heroimg { position:absolute; right:0; top:0; width:92mm; height:104mm; object-fit:cover; object-position: 45% center; }
+  .heroimg-fade { position:absolute; right:0; top:0; width:92mm; height:104mm; background: linear-gradient(90deg, var(--navy) 0%, rgba(30,42,71,0) 35%); }
+  .facts { position:relative; display:flex; gap:7mm; margin-top:6mm; }
+  .fact b { display:block; font-size: 17pt; font-weight:800; color:#fff; }
+  .fact span { font-size: 7.5pt; letter-spacing:.08em; text-transform:uppercase; color:#b9c1d4; }
+
+  .body { padding: 6mm 14mm 0; }
+  .h2 { font-size: 13pt; font-weight:800; color: var(--navy); margin: 0 0 4mm; }
+  .grid { display:grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .card { background:#fff; border:1px solid var(--line); border-radius: 3mm; padding: 4mm; display:flex; gap:4mm; }
+  .card.wide { grid-column: 1 / span 2; }
+  .card img { object-fit: contain; }
+  .pname { font-weight:800; font-size: 11pt; color: var(--navy); margin:0 0 1mm; }
+  .price { font-size: 8.5pt; color: var(--muted); margin:0 0 2mm; }
+  .price b { color: var(--ink); }
+  ul { margin: 0; padding-left: 4mm; font-size: 8.6pt; line-height:1.45; }
+  .spec { font-size: 7.2pt; color: var(--muted); margin-top: 2mm; line-height:1.4; text-transform: uppercase; letter-spacing:.03em; }
+  .capes { display:flex; gap:1mm; align-items:center; flex:0 0 78mm; }
+  .patches { display:flex; gap:3mm; align-items:center; margin-top:2mm; }
+  .patches img { height: 10mm; }
+  .tag { display:inline-block; background: var(--yellow); color: var(--navy); font-size:7pt; font-weight:700; padding: .6mm 2mm; border-radius: 10mm; margin: 0 1mm 1.5mm 0; }
+  .foot { position:absolute; left:14mm; right:14mm; bottom:5mm; font-size:7pt; color: var(--muted); display:flex; justify-content:space-between; border-top:1px solid var(--line); padding-top:2mm; }
+
+  /* Seite 2 */
+  .top2 { background: var(--navy); color:#fff; padding: 9mm 14mm 7mm; }
+  .top2 h2 { margin:2mm 0 0; font-size: 20pt; font-weight:800; }
+  .top2 h2 span { color: var(--yellow); }
+  .why { display:grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; padding: 6mm 14mm 0; }
+  .why div { background:#fff; border:1px solid var(--line); border-radius:3mm; padding:4mm; }
+  .why b { display:block; color: var(--navy); font-size: 10pt; margin-bottom:1.5mm; }
+  .why p { margin:0; font-size: 8.6pt; line-height:1.45; }
+  .num { display:inline-block; width:7mm; height:7mm; line-height:7mm; text-align:center; border-radius:50%; background: var(--yellow); color: var(--navy); font-weight:800; font-size:9pt; margin-bottom:2mm; }
+  table { width:100%; border-collapse: collapse; font-size: 8.8pt; background:#fff; }
+  th { text-align:left; font-size:7.5pt; text-transform:uppercase; letter-spacing:.06em; color: var(--muted); font-weight:600; padding: 2mm 2.5mm; border-bottom: 2px solid var(--navy); }
+  td { padding: 2.2mm 2.5mm; border-bottom: 1px solid var(--line); }
+  td.n, th.n { white-space:nowrap; text-align:right; font-variant-numeric: tabular-nums; }
+  .sec { padding: 7mm 14mm 0; }
+  .set { display:grid; grid-template-columns: 1.25fr 1fr; gap:5mm; }
+  .setbox { background:#fff; border: 2px solid var(--navy); border-radius:3mm; padding:5mm; }
+  .setbox h3 { margin:0 0 2mm; color: var(--navy); font-size: 12pt; }
+  .setbox table td { border-bottom:1px dotted var(--line); padding:1.4mm 0; }
+  .sum td { font-weight:800; border-top: 2px solid var(--navy); border-bottom:none !important; padding-top:2mm !important; }
+  .offer { background: var(--yellow); border-radius:3mm; padding:5mm; color: var(--navy); }
+  .offer h3 { margin:0 0 2mm; font-size: 12pt; }
+  .todo { border: 1.5px dashed var(--navy); border-radius:2mm; padding: 2.5mm; font-size: 8.6pt; background: rgba(255,255,255,.55); margin-top:2.5mm; }
+  .contact { display:grid; grid-template-columns: 1fr 1fr; gap:5mm; align-items:start; }
+  .contact .box { background: var(--navy); color:#fff; border-radius:3mm; padding:5mm; }
+  .contact .box b { color: var(--yellow); }
+  .contact p { margin: 0 0 1.5mm; font-size: 9pt; line-height:1.45; }
+  .small { font-size: 7pt; color: var(--muted); line-height:1.45; }
+  .photos { display:grid; grid-template-columns: 1.6fr 1fr; gap:4mm; padding: 7mm 14mm 0; }
+  .photos img { width:100%; height:58mm; object-fit:cover; border-radius:3mm; display:block; }
+  .photos p { grid-column: 1 / span 2; margin: 1mm 0 0; font-size: 8pt; color: var(--muted); }
+  .contactbar { position:absolute; left:14mm; right:14mm; bottom:10mm; background: var(--navy); color:#fff; border-radius:3mm; padding:6mm 7mm; display:grid; grid-template-columns: 1.1fr 1.1fr 1fr; gap:5mm; align-items:center; }
+  .contactbar p { margin:0; }
+  .cb-label { font-size:7.5pt; letter-spacing:.14em; text-transform:uppercase; color: var(--yellow); font-weight:700; margin-bottom:1.5mm !important; }
+  .cb-name { font-size: 12pt; font-weight:800; }
+  .cb-line { font-size: 9.5pt; line-height:1.5; color:#dfe3ec; }
+  .cb-line b { color:#fff; }
+  .cb-cta { background: var(--yellow); color: var(--navy); font-weight:800; font-size: 10.5pt; border-radius:2.5mm; padding: 4mm; text-align:center; line-height:1.3; }
+</style>
+</head>
+<body>
+
+<!-- SEITE 1 -->
+<section class="page">
+  <div class="hero">
+    <img class="heroimg" src="img/kind_nacht.png" alt="Kind mit leuchtendem LED-Warncape im Dunkeln">
+    <div class="heroimg-fade"></div>
+    <img class="logo" src="img/logo.png" alt="heyReflect">
+    <p class="eyebrow">Händlerinfo · Glowy Kids · HW 2026/27</p>
+    <h1>Sichtbar auf<br>dem Schulweg.<br><span>Aktiv leuchten.</span></h1>
+    <p class="sub">LED-Warnbekleidung für Kinder – der Zusatzverkauf zu Schulranzen, Kinderschuh und Winterjacke.</p>
+    <div class="facts">
+      <div class="fact"><b>bis 400 m</b><span>sichtbar*</span></div>
+      <div class="fact"><b>ca. 10 h</b><span>Akkulaufzeit</span></div>
+      <div class="fact"><b>USB</b><span>aufladbar</span></div>
+    </div>
+  </div>
+
+  <div class="body">
+    <p class="h2">Das Kindersortiment</p>
+    <div class="grid">
+
+      <div class="card wide">
+        <div class="capes">
+          <img src="img/cape_gelb.png" style="height:28mm" alt="LED-Warncape gelb">
+          <img src="img/cape_pink.png" style="height:28mm" alt="LED-Warncape gelb/peach pink">
+          <img src="img/cape_petrol.png" style="height:28mm" alt="LED-Warncape gelb/petrol grün">
+        </div>
+        <div>
+          <span class="tag">Passt zur Ranzenberatung</span>
+          <p class="pname">LED-Warncape Kind</p>
+          <p class="price">EKP <b>23,67 €</b> · UVP <b>44,90 €</b></p>
+          <ul>
+            <li>Einfach über den Kopf gezogen – passt über Schulranzen und Rucksack</li>
+            <li>Drei Farben, individualisierbar mit Klett-Patches (1 Patch inklusive)</li>
+            <li>Helle LEDs leuchten aktiv, dazu Reflektoren</li>
+          </ul>
+          <p class="spec">Größen S 92–116 · M 122–140 · L 146–158 · Farben gelb, gelb/peach pink, gelb/petrol grün · ca. 100 g inkl. Akku · PSA (EU) 2016/425, EN 13356</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="img/weste_kind.png" style="width:30mm; height:30mm" alt="LED-Warnweste Kind">
+        <div>
+          <p class="pname">LED-Warnweste Kind</p>
+          <p class="price">EKP <b>23,89 €</b> · UVP <b>44,90 €</b></p>
+          <ul>
+            <li>Rundum sichtbar</li>
+            <li>Wächst per Klett über mehrere Größen mit</li>
+            <li>Sitzt eng, verrutscht nicht beim Toben</li>
+          </ul>
+          <p class="spec">Größen S 92–104 · M 110–122 · L 128–146 · gelb (EN 13356) · ca. 100 g · PSA (EU) 2016/425, EN ISO 13688, Hohenstein Prüfansatz</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="img/kinderwagen_nacht.png" style="width:30mm; height:30mm; object-fit:cover; border-radius:2mm" alt="LED-Kinderwagen-Strap im Dunkeln">
+        <div>
+          <p class="pname">LED-Kinderwagen-Strap</p>
+          <p class="price">EKP <b>16,70 €</b> · UVP <b>34,90 €</b></p>
+          <ul>
+            <li>Sichtbar ab dem ersten Tag – auf dem Weg zur Kita</li>
+            <li>Langer Klett, passt an alle gängigen Kinderwagen</li>
+          </ul>
+          <p class="spec">Einheitsgröße · gelb, schwarz · ca. 120 g inkl. Akku</p>
+        </div>
+      </div>
+
+      <div class="card wide" style="align-items:center">
+        <div style="flex:1">
+          <p class="pname">Klett-Patches – Zusatzverkauf an der Kasse</p>
+          <p class="price">EKP <b>1,83 €</b> · UVP <b>3,90 €</b> · Marge rund 44 %</p>
+          <div class="patches">
+            <img src="img/patch0.png" alt=""><img src="img/patch1.png" alt=""><img src="img/patch2.png" alt=""><img src="img/patch3.png" alt=""><img src="img/patch4.png" alt=""><img src="img/patch5.png" alt=""><img src="img/patch6.png" alt=""><img src="img/patch7.png" alt=""><img src="img/patch8.png" alt="">
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="foot"><span>* Sichtweite der LEDs laut Herstellerangabe; Reflektoren ca. 140 m. LEDs wasserdicht, Produkte nach Entnahme des Akkus waschbar.</span><span>heyreflect.com</span></div>
+</section>
+
+<!-- SEITE 2 -->
+<section class="page">
+  <div class="top2">
+    <img class="logo" src="img/logo.png" alt="heyReflect">
+    <h2>Warum Glowy Kids <span>in Ihr Sortiment</span> passt</h2>
+  </div>
+
+  <div class="photos">
+    <img src="img/kinder_ranzen_1.png" alt="Zwei Schulkinder mit LED-Warncape über dem Schulranzen">
+    <img src="img/kinder_ranzen_2.png" alt="Mädchen mit LED-Warncape über dem Schulranzen">
+    <p>Glowy Kids im Einsatz: Das Cape passt über den Schulranzen – mit Motiv-Patch zum Selbstgestalten.</p>
+  </div>
+
+  <div class="why">
+    <div><span class="num">1</span><b>Zusatzverkauf mit Anlass</b><p>Ranzenkauf, Kinderschuh, Winterjacke: Eltern denken in diesem Moment an den Schulweg. Das Cape liegt griffbereit daneben.</p></div>
+    <div><span class="num">2</span><b>Leuchtet selbst</b><p>Reflektoren wirken erst im Scheinwerferlicht. Unsere LEDs leuchten aktiv – der Unterschied zur klassischen Warnweste.</p></div>
+    <div><span class="num">3</span><b>Kinder wollen es tragen</b><p>Drei Farben und Motiv-Patches zum Selbstgestalten. Die Patches bringen Wiederholungskäufe an die Kasse.</p></div>
+  </div>
+
+  <div class="sec">
+    <p class="h2">Händlerpreise HW 2026/27</p>
+    <table>
+      <thead><tr><th>Artikel</th><th>Größen</th><th class="n">EKP netto</th><th class="n">UVP</th><th class="n">Marge*</th></tr></thead>
+      <tbody>
+        <tr><td>LED-Warncape Kind (gelb, gelb/pink, gelb/petrol) inkl. Patch</td><td>92–158</td><td class="n">23,67 €</td><td class="n">44,90 €</td><td class="n">37 %</td></tr>
+        <tr><td>LED-Warnweste Kind</td><td>92–146</td><td class="n">23,89 €</td><td class="n">44,90 €</td><td class="n">37 %</td></tr>
+        <tr><td>LED-Kinderwagen-Strap (gelb, schwarz)</td><td>onesize</td><td class="n">16,70 €</td><td class="n">34,90 €</td><td class="n">43 %</td></tr>
+        <tr><td>Klett-Patch, alle Motive</td><td>onesize</td><td class="n">1,83 €</td><td class="n">3,90 €</td><td class="n">44 %</td></tr>
+      </tbody>
+    </table>
+    <p class="small" style="margin-top:1.5mm">* Marge bezogen auf UVP ohne 19 % MwSt. · EKP netto zzgl. MwSt. · Preise gültig Herbst/Winter 2026/27</p>
+  </div>
+
+  <div class="contactbar">
+    <div>
+      <p class="cb-label">Bestellung &amp; Kontakt</p>
+      <p class="cb-name">Simon Schirrmacher</p>
+      <p class="cb-line">Vertriebsleitung</p>
+    </div>
+    <div>
+      <p class="cb-line"><b>simon@heyreflect.com</b></p>
+      <p class="cb-line">heyreflect.com</p>
+    </div>
+    <div class="cb-cta">Kostenlose Muster?<br>Kurze Mail genügt.</div>
+  </div>
+</section>
+
+</body>
+</html>
