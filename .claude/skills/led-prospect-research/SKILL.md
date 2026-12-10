@@ -7,6 +7,8 @@ description: Prospect-Recherche für heyReflect (LED-Westen und -Capes, v. a. f�
 
 Ziel: Neue Händler und Fördervereine finden, die nachweislich ins ICP passen, so belegt und bewertet, dass das Team sie ohne Nacharbeit anschreiben kann – und aus den laufenden Listen lernen, welches ICP-Merkmal wirklich zählt.
 
+**Vorrang:** `CLAUDE.md` im Repo-Root (ICP-Regel 04.12.2026, Händlerpakete). Wo `references/` davon abweicht (z. B. Einzelläden, Mindestbestellwert), gilt `CLAUDE.md`.
+
 **Zuerst lesen:** `references/icp.md` (Produkt, ICP H und F, Scoring, Kontaktregeln). Für Recherche zusätzlich `references/suchwege.md`, für Ein-/Ausgabe `references/datenformat.md`.
 
 ## Modus erkennen

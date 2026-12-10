@@ -1,5 +1,10 @@
 # ICP heyReflect – Version 2
 
+> **Hinweis 10.12.2026:** Teile dieser Fassung sind überholt. Vorrang hat `CLAUDE.md` im Repo-Root:
+> - ICP-Regel 04.12.: kleine Kinder-, Fahrrad- und Ranzenläden (1–3 Häuser) sind ICP (S-Paket) – „Einzelläden aussortieren“ gilt dort nicht mehr.
+> - Konditionen: Händlerpakete S/M/L (340/650/1.270 € netto), keine Mindestbestellwerte 2.500/5.000 €.
+> - „> 20.000 Familien“ nur mit Beleg verwenden.
+
 Stand: 24.11.2026 · Abgeleitet aus den laufenden Listen („heyReflect Akquise-Pipeline Händler“, „Leads – Fördervereine Grundschulen Hamburg“). Noch ohne Rückmeldungen von Prospects – Annahmen unten prüfen, sobald Antworten kommen.
 
 ## Produkt (was wir verkaufen)
