@@ -78,7 +78,7 @@ Händlermarge auf UVP netto (19 % MwSt.): ca. 35–44 %, Sport-/Freizeitweste ca
 - Jeden neuen Lead und jeden Mail-Entwurf vor Versand gegen diese Regel prüfen
 
 ## Arbeitslisten (Google Drive, geteilte Ablage „Vertrieb“)
-- Händler: „heyReflect Akquise-Pipeline Händler“ (Blätter Inhaber, Mittelgroß, Outdoor pflegen; Stufen 1–7 / X laut Scorecard)
+- Händler: „heyReflect Akquise-Pipeline Händler“ (nur Reiter „Alle Händler“ pflegen; Stufen 1–7 / X)
 - Fördervereine HH: „Leads – Fördervereine Grundschulen Hamburg“ (Blatt „Pipeline“ führend)
 - Werbeaussagen wie „über 20.000 Familien“ oder „von unabhängigen Instituten geprüft“ nur mit Beleg verwenden
 
@@ -103,14 +103,16 @@ Händlermarge auf UVP netto (19 % MwSt.): ca. 35–44 %, Sport-/Freizeitweste ca
 
 ## Systeme und Links
 - **Akquise-Pipeline** (Google Sheet, geteiltes Laufwerk „Vertrieb“): „heyReflect Akquise-Pipeline Händler“, ID `1rQTJ1LH9NKALsuLXtXC_GcP3m-my2wwPm03MEWmuZxU`
-  - Blätter: Scorecard (nur Formeln, nicht überschreiben), Inhaber, Mittelgroß, Outdoor, Dashboard-Daten (nur Formeln – führt die drei Listen zusammen).
-  - Gebietsschema de_DE: Formeln mit Semikolon. Datums-Spalten sind validiert (TT.MM.JJJJ).
+  - Seit Umbau 10.12.2026 führend: Reiter **„Alle Händler“** (1 Zeile je Laden, keine Dubletten). Zeilen 1–2 Kopf, Daten ab Zeile 3. Sicherung vor Umbau: „… – SICHERUNG 10.12.2026 (vor Umbau)“, ID `1Rw-CPHeO33jpO1inXWp7A6HDgtLr7MuwSJdPpf6VYm4`.
+  - Spalten: A Firma, B Branche, C Größe, D Status (Stufe), E Fokus, F Nächster Schritt, G Fällig am, H Antwort, I Letzter Kontakt, J Weihnachtsmail, K Paket (S/M/L), L Ansprechpartner, M E-Mail, N Anrede, O Ort, P PLZ, Q Straße, R Filialen, S Auftragswert €, T Erwarteter Wert €, U Forecast (Formel), V Abschluss erwartet, W Fit, X Westen, Y Kinder-Sortiment, Z Aufhänger, AA Website, AB Prüfhinweis, AC Notizen/Verlauf, AD Schritt laut alter Liste, AE Quelle, AF Herkunft (alter Reiter).
+  - Branche (Auswahl): Rad · Laufen · Outdoor · Sport (Intersport u. a.) · Kinder/Spielwaren · Schulranzen · Verbund/Verband. Größe steht getrennt in C. Fokus: Aktiv · Neu – noch nicht angeschrieben · Kunde · Zurückgestellt · Ruht (Absage) · Aussortiert · GESPERRT – Widerspruch.
+  - Zum Ordnen Filteransichten nutzen (z. B. „Nachfass bis 16.12.“, „Antworten erhalten“, je Branche) – Zeilennummern können sich ändern, Händler immer per Name suchen.
+  - „Übersicht“ (erster Reiter): Kennzahlen und Matrizen per Formel, nicht überschreiben. „Dashboard-Daten“ (ausgeblendet, nur Formeln) liest aus „Alle Händler“.
+  - Alte Reiter Inhaber, Mittelgroß, Outdoor, Scorecard heißen jetzt „Archiv – … (alt)“, sind ausgeblendet und werden **nicht mehr gepflegt**.
+  - Gebietsschema de_DE: Formeln mit Semikolon. Datumsangaben TT.MM.JJJJ.
   - Stufen (Auswahlliste): 1 Recherche fertig · 2 Brief versendet (gilt auch für E-Mail) · 3 Im Gespräch · 4 Muster beim Händler · 5 Angebot · 6 Bestellt · 7 Nachorder · X Verloren (Absage oder 2 Kontakte ohne Reaktion).
-  - Spalten Mittelgroß: S stufe, T stufe_seit, U brief_am, V naechster_schritt, W faellig_am, AF notiz. Inhaber: M stufe, N brief_am, O naechster_schritt, P faellig_am. Outdoor (seit 25.11. umsortiert): A firma, B stufe, C brief_am, D naechster_schritt, E faellig_am, F segment, G ort, H filialen, I geschaeftsfuehrung, J strasse*, K plz*, L website, M kinder_sortiment, N westen_im_sortiment, O aufhaenger, P quelle*, Q pruefhinweis, R notiz, S auftragswert_eur (* ausgeblendet). Segment „6 Filialist Rad/Lauf/Outdoor/Sport“ = Ricos Filialisten-Liste vom 25.11. Zeilen nicht sortieren (Kalendertermine nennen Zeilennummern) – zum Ordnen den Filter nutzen.
-  - Ausgeblendet in Inhaber: G/H (Adresse); in Mittelgroß: G/H (Adresse), K–P (Einzelscores K1–K6). Formeln bleiben unberührt.
-  - Fahrrad Rachow steht in Inhaber und Mittelgroß – **nur in Mittelgroß pflegen**.
-- **Vertriebs-Dashboard** (claude.ai, angepinnt): https://claude.ai/artifact/JYetdnHdbagqpjmxJvDD1a – Reiter Aktivität und Sales, liest live aus „Dashboard-Daten“. Link auch in Scorecard!E1 und als Doc im Drive „Vertrieb“.
-- **Outdoor-Leads** auch als eigene Datei im Drive „Vertrieb“ (Archiv-Kopie) – gepflegt wird nur das Blatt „Outdoor“.
+- **Vertriebs-Dashboard** (claude.ai, angepinnt): https://claude.ai/artifact/JYetdnHdbagqpjmxJvDD1a – Reiter Aktivität und Sales, liest live aus „Dashboard-Daten“. Link auch in Übersicht!H1 und als Doc im Drive „Vertrieb“.
+- **Outdoor-Leads** auch als eigene Datei im Drive „Vertrieb“ (Archiv-Kopie) – gepflegt wird nur „Alle Händler“.
 - **Kalender**: Nachfass-Termine als Einzeltermine mit Händlerliste in der Beschreibung.
 - **Gmail-Connector**: muss mit **simon@heyreflect.com** verbunden sein (prüfen: `list_drafts` → `sender`). Nie vom privaten googlemail-Konto aus Akquise machen. Der Connector schreibt Links in Entwürfen auf google.com/url um → Simon prüft Links vor dem Versand.
 
@@ -119,7 +121,7 @@ Händlermarge auf UVP netto (19 % MwSt.): ca. 35–44 %, Sport-/Freizeitweste ca
 2. Daniel prüft ICP-Fit, Dubletten und Doppelansprache gegen Pipeline und `in:sent` → `daten/`.
 3. Claude legt Gmail-Entwürfe an (nie direkt senden ohne Simons ausdrückliches „senden“).
 4. Simon hängt Broschüre an und versendet.
-5. Nach „raus“: Pipeline-Stufe 2, Datum, nächster Schritt, Fälligkeit +7 Tage, Kalendertermin.
+5. Nach „raus“: Pipeline („Alle Händler“) Stufe 2, Datum, nächster Schritt, Fälligkeit +7 Tage, Kalendertermin.
 6. Nachfassen per Telefon; 2 Kontakte ohne Reaktion → X Verloren.
 
 ## ICP-Dateien
